@@ -10,6 +10,7 @@ function getPoints(value) {
 }
 
 function checkNaughtyOrNice(){
+    console.log('hello')
 const q1 = document.getElementById('q1').value
 const q2 = document.getElementById('q2').value
 const q3 = document.getElementById('q3').value
