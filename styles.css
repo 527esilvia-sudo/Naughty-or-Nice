@@ -61,6 +61,15 @@ body {
     border: 2px solid #F75C66;
 }
 
+/* Use the same display font for result badges and the Check Entry button */
+.nice, .naughty {
+    font-family: "ltc-goudy-heavyface-pro", sans-serif;
+}
+
+.btn.btn-lg {
+    font-family: "ltc-goudy-heavyface-pro", sans-serif;
+}
+
 option[value="nice"] {
     background-color: #E63946;
     color: #FFFFFF;
@@ -107,4 +116,21 @@ option[value="naughty"] {
 .btn:hover {
     background-color: lime;
     border-color: lime;
+}
+
+/* Headings font as requested */
+h1, h2, h3, h4, h5, h6 {
+    font-family: "ltc-goudy-heavyface-pro", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+/* Make only the question labels easier to read (subtle outline) */
+.card label.form-label {
+    font-family: "ltc-goudy-heavyface-pro", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: #fff8e1;
+    letter-spacing: 0.06em;
+    text-shadow: 0 2px 6px rgba(0,0,0,0.6);
 }
