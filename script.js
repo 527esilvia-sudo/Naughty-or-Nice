@@ -22,16 +22,18 @@ function checkNaughtyOrNice() {
 
     const resultDiv = document.getElementById('result')
     const modalBody = document.getElementById('modalBody')
+    const emojiPopup = document.getElementById('emojiPopup')
+
     if (score > 2.5) {
         const niceMessage = '🎄 Ho ho ho! You\'re on the NICE list! Keep being awesome! 🎅'
         resultDiv.innerHTML = niceMessage
         resultDiv.className = 'mt-3 result-box nice'
-        emojiPopup.innerHTML = '🎅'
+        emojiPopup.textContent = '🎅'
     } else {
         const naughtyMessage = '😈 Oh no! You\'re on the NAUGHTY list! Time to turn it around! 🎁'
         resultDiv.innerHTML = naughtyMessage
         resultDiv.className = 'mt-3 result-box naughty'
-        emojiPopup.innerHTML = '😈'
+        emojiPopup.textContent = '😈'
     }
     resultDiv.style.display = 'block'
     emojiPopup.style.display = 'block'
