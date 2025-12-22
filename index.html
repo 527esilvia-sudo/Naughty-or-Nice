@@ -28,60 +28,60 @@
                 <div class="row justify-content-center">
                     <div class="col-12">
                         <div class="card">
-                            <img class="card-img-top" src="holder.js/100x180/" alt="Title" />
+                            
                             <div class="card-body">
-                                <h4 class="card-title">Naughty or Nice?</h4>
+                                <h4 class="card-title">Naughty or Nice</h4>
                                 <p class="card-text">Answer each Question. Blank counts as no.</p>
                                 <div class="mb-3">
-                                    <label for="q1" class="form-label fw-semibold">Did you help someone this week?</label>
+                                    <label for="q1" class="form-label fw-semibold">Did you help someone in need this week?</label>
                                     <select id="q1" class="form-select">
                                         <option value="">Choose</option>
                                         <option value="nice">Yes</option>
-                                        <option value="naughty">no</option>
+                                        <option value="naughty">No</option>
 
                                     </select>
                                     
     
                                 </div>
                                  <div class="mb-3">
-                                    <label for="q2" class="form-label fw-semibold">Did you help someone this week?</label>
+                                    <label for="q2" class="form-label fw-semibold">Did you share your belongings with others?</label>
                                     <select id="q2" class="form-select">
                                         <option value="">Choose</option>
                                         <option value="nice">Yes</option>
-                                        <option value="naughty">no</option>
+                                        <option value="naughty">No</option>
 
                                     </select>
                                     
     
                                 </div>
                                  <div class="mb-3">
-                                    <label for="q3" class="form-label fw-semibold">Did you help someone this week?</label>
+                                    <label for="q3" class="form-label fw-semibold">Did you say thank you when someone helped you?</label>
                                     <select id="q3" class="form-select">
                                         <option value="">Choose</option>
                                         <option value="nice">Yes</option>
-                                        <option value="naughty">no</option>
+                                        <option value="naughty">No</option>
 
                                     </select>
                                     
     
                                 </div>
                                  <div class="mb-3">
-                                    <label for="q4" class="form-label fw-semibold">Did you help someone this week?</label>
+                                    <label for="q4" class="form-label fw-semibold">Did you clean up your mess without being asked?</label>
                                     <select id="q4" class="form-select">
                                         <option value="">Choose</option>
                                         <option value="nice">Yes</option>
-                                        <option value="naughty">no</option>
+                                        <option value="naughty">No</option>
 
                                     </select>
                                     
     
                                 </div>
                                  <div class="mb-3">
-                                    <label for="q5" class="form-label fw-semibold">Did you help someone this week?</label>
+                                    <label for="q5" class="form-label fw-semibold">Did you tell the truth even when it was hard?</label>
                                     <select id="q5" class="form-select">
                                         <option value="">Choose</option>
                                         <option value="nice">Yes</option>
-                                        <option value="naughty">no</option>
+                                        <option value="naughty">No</option>
 
                                     </select>
                                     
@@ -90,6 +90,8 @@
                                 <button class="btn btn-lg" onclick="checkNaughtyOrNice()">Check Entry
 
                                 </button>
+                                <div id="result" class="mt-3 result-box" style="display: none;"></div>
+                                
                             </div>
                         </div>
                         
@@ -97,6 +99,8 @@
                 </div>
             </div>
         </main>
+
+        <div id="emojiPopup" class="emoji-popup"></div>
         <footer>
             <!-- place footer here -->
         </footer>
